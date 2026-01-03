@@ -2,15 +2,15 @@ import React from 'react'
 
 const partners = [
   {
-    name: "RSUP Dr. Soetomo",
+    name: "Dr. Soetomo General Academic Hospital",
     logo: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSi3k6uI4hlaTVxODGIp3zYk0pal0jGWPkGyw&s"
   },
   {
-    name: "Rumah Sakit Universitas Airlangga",
-    logo: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdboohSrywGKzUtdM2VBbO0_z4Bf-LfLX4kg&s" // ganti dengan logo asli
+    name: "Universitas Airlangga Hospital",
+    logo: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdboohSrywGKzUtdM2VBbO0_z4Bf-LfLX4kg&s"
   },
   {
-    name: "RSGM Universitas Airlangga",
+    name: "Dental and Oral Hospital, Universitas Airlangga",
     logo: "https://direktori.vokasi.unair.ac.id/wp-content/uploads/2024/07/2.-Rumah-Sakit-Gigi-dan-Mulut-FKG-Universitas-Airlangga.jpg"
   }
 ];
@@ -25,15 +25,15 @@ export default function App() {
             Mouth<span className="text-teal-400">EZ</span>
           </h1>
           <p className="text-xl md:text-2xl max-w-4xl mx-auto leading-relaxed mb-10">
-            MouthEZ adalah aplikasi yang memberikan cara mudah dan praktis untuk mendeteksi kanker mulut secara dini, 
-            membantu masyarakat di daerah terpencil meningkatkan kesadaran dan mencari perawatan medis tepat waktu.
+            MouthEZ is an application that provides an easy and practical way to detect oral cancer early, 
+            helping people in remote areas raise awareness and seek timely medical treatment.
           </p>
           <div className="flex flex-col sm:flex-row gap-6 justify-center">
             <a href="#" className="bg-teal-500 hover:bg-teal-400 text-black font-bold py-4 px-12 rounded-full text-xl transition">
-              Download Aplikasi
+              Download the App
             </a>
             <a href="#demo" className="border-2 border-white hover:bg-white hover:text-teal-900 font-bold py-4 px-12 rounded-full text-xl transition">
-              Lihat Demo
+              View Demo
             </a>
           </div>
         </div>
@@ -42,22 +42,31 @@ export default function App() {
       {/* Why Important */}
       <section className="py-16 px-6 bg-white/10 backdrop-blur-lg">
         <div className="max-w-7xl mx-auto">
-          <h2 className="text-4xl md:text-6xl font-bold text-center mb-12">Why is this important?</h2>
+          <h2 className="text-4xl md:text-6xl font-bold text-center mb-12">
+            Why is this important?
+          </h2>
           <div className="grid md:grid-cols-3 gap-10 text-center">
             <div className="bg-white/20 rounded-3xl p-10 backdrop-blur">
               <div className="text-8xl font-bold text-red-500">15</div>
-              <p className="text-2xl mt-4">Penyebab kematian terbanyak ke-15 secara global</p>
-              <p className="text-lg opacity-90 mt-2">188.438 kematian tercatat pada 2022<br/>(West et al., 2023)</p>
+              <p className="text-2xl mt-4">
+                15th leading cause of cancer-related deaths globally
+              </p>
+              <p className="text-lg opacity-90 mt-2">
+                188,438 deaths recorded in 2022<br />
+                (West et al., 2023)
+              </p>
             </div>
             <div className="bg-white/20 rounded-3xl p-10 backdrop-blur">
               <div className="text-8xl font-bold text-purple-400">27%</div>
-              <p className="text-xl mt-4">Hanya 27% dokter yang benar-benar paham metode deteksi dini</p>
+              <p className="text-xl mt-4">
+                Only 27% of doctors fully understand early detection methods
+              </p>
             </div>
             <div className="bg-white/20 rounded-3xl p-10 backdrop-blur">
               <p className="text-xl leading-relaxed">
-                Kesadaran publik masih rendah<br/>
-                Skrining kanker mulut belum jadi prioritas nasional<br/>
-                Akses sangat terbatas di daerah terpencil
+                Public awareness remains low<br />
+                Oral cancer screening is not yet a national priority<br />
+                Access is very limited in remote areas
               </p>
             </div>
           </div>
@@ -67,7 +76,9 @@ export default function App() {
       {/* Advantages */}
       <section className="py-16 px-6">
         <div className="max-w-7xl mx-auto text-center">
-          <h2 className="text-4xl font-bold mb-4 bg-green-500 text-black inline-block px-8 py-3 rounded-full">Advantages</h2>
+          <h2 className="text-4xl font-bold mb-4 bg-green-500 text-black inline-block px-8 py-3 rounded-full">
+            Advantages
+          </h2>
           <div className="grid grid-cols-2 md:grid-cols-5 gap-6 mt-12">
             {[
               { icon: "fas fa-brain", text: "CNN Algorithm" },
@@ -93,25 +104,29 @@ export default function App() {
               What is CNN?
             </h2>
             <p className="text-lg leading-relaxed">
-              Convolutional Neural Networks (CNN) adalah sistem kecerdasan buatan yang menggunakan jaringan saraf berlapis untuk 
-              mengidentifikasi, mengenali, dan mengklasifikasikan objek dalam gambar. 
-              <strong> Hyperband</strong> adalah metode tuning hyperparameter canggih yang menghilangkan konfigurasi buruk 
-              dengan cepat sehingga menemukan pengaturan CNN terbaik.
+              Convolutional Neural Networks (CNN) are artificial intelligence systems that use layered neural networks to 
+              identify, recognize, and classify objects in images. 
+              <strong> Hyperband</strong> is an advanced hyperparameter tuning method that quickly eliminates poor configurations 
+              to find the best-performing CNN setup.
             </p>
             <div className="mt-8 grid grid-cols-2 gap-6">
               <div className="bg-teal-800/50 p-6 rounded-xl text-center">
                 <h3 className="font-bold">INPUT</h3>
-                <p className="text-sm mt-2">Foto Mulut</p>
+                <p className="text-sm mt-2">Mouth Photo</p>
               </div>
               <div className="bg-teal-800/50 p-6 rounded-xl text-center">
                 <h3 className="font-bold">OUTPUT</h3>
-                <p className="text-sm mt-2">Kanker / Non-Kanker</p>
+                <p className="text-sm mt-2">Cancer / Non-Cancer</p>
               </div>
             </div>
           </div>
           <div className="flex justify-center">
             <div className="bg-black/40 p-8 rounded-3xl">
-              <img src="https://akad.in/storage/images/B2tKqujHViOnqxz41nn3PgcNhznUjZChTKLJdhef.jpg" alt="App Demo" className="rounded-2xl shadow-2xl" />
+              <img
+                src="https://akad.in/storage/images/B2tKqujHViOnqxz41nn3PgcNhznUjZChTKLJdhef.jpg"
+                alt="App Demo"
+                className="rounded-2xl shadow-2xl"
+              />
             </div>
           </div>
         </div>
@@ -128,7 +143,7 @@ export default function App() {
               {[
                 "Download MouthEZ",
                 "Register / Login",
-                "Take Photo of Mouth",
+                "Take a Photo of Your Mouth",
               ].map((step, i) => (
                 <div key={i} className="text-center">
                   <div className="w-20 h-20 bg-teal-500 rounded-full flex items-center justify-center mx-auto text-4xl font-bold mb-4">
@@ -139,7 +154,7 @@ export default function App() {
               ))}
             </div>
             <p className="mt-10 text-2xl font-bold text-green-400">
-              Dapatkan Hasil Instan + Rekomendasi Medis
+              Get Instant Results + Medical Recommendations
             </p>
           </div>
         </div>
@@ -151,15 +166,16 @@ export default function App() {
           <h2 className="text-3xl font-bold mb-4 bg-green-500 text-black inline-block px-8 py-3 rounded-full">
             Working Partnership
           </h2>
-          <p className="text-xl mb-10">Development of this application is supported by</p>
-          
-          <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-3 gap-10 max-w-5xl mx-auto">
+          <p className="text-xl mb-10">
+            The development of this application is supported by
+          </p>
+
+          <div className="grid grid-cols-2 md:grid-cols-3 gap-10 max-w-5xl mx-auto">
             {partners.map((partner) => (
               <div
                 key={partner.name}
                 className="flex flex-col items-center justify-center bg-white/20 rounded-2xl p-8 hover:bg-white/30 transition-all duration-300 hover:scale-105 shadow-xl"
               >
-                {/* Logo */}
                 <div className="w-32 h-32 mb-5 flex items-center justify-center">
                   <img
                     src={partner.logo}
@@ -168,27 +184,30 @@ export default function App() {
                     loading="lazy"
                   />
                 </div>
-
-                {/* Nama di Bawah Logo */}
                 <p className="text-center font-semibold text-sm md:text-base leading-tight">
                   {partner.name}
                 </p>
               </div>
             ))}
           </div>
-
         </div>
       </section>
 
       {/* Footer CTA */}
       <footer className="py-16 px-6 text-center bg-black/50">
-        <h2 className="text-5xl font-bold mb-6">Deteksi Dini, Selamatkan Nyawa</h2>
-        <p className="text-2xl mb-10">Download MouthEZ sekarang dan mulai skrining hari ini!</p>
+        <h2 className="text-5xl font-bold mb-6">
+          Early Detection Saves Lives
+        </h2>
+        <p className="text-2xl mb-10">
+          Download MouthEZ now and start screening today!
+        </p>
         <a href="#" className="bg-teal-500 hover:bg-teal-400 text-black font-bold py-5 px-16 rounded-full text-2xl inline-flex items-center gap-4 transition">
           <i className="fab fa-google-play text-4xl"></i>
-          Download di Play Store
+          Download Now
         </a>
-        <p className="mt-12 text-sm opacity-75">© 2025 MouthEZ – Dibuat dengan ❤️ untuk Indonesia</p>
+        <p className="mt-12 text-sm opacity-75">
+          © 2025 MouthEZ – Made with ❤️ for Indonesia
+        </p>
       </footer>
     </>
   )
